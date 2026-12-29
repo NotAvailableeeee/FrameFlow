@@ -1,0 +1,7 @@
+# 可选：本地“歌曲音频 + 原始歌词”强制对轨
+# Python 3.12，首次运行还会由 WhisperX 下载相应模型。
+whisperx==3.2.0
+# pyannote-audio 3.1.1 仍使用 np.NaN，不能与 numpy 2 一起运行。
+numpy==1.26.4
+# pyannote.audio 的 VAD 导入链直接导入 matplotlib。
+matplotlib==3.9.4

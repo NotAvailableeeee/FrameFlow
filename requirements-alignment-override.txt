@@ -1,0 +1,18 @@
+# WhisperX 3.2.0 固定的 faster-whisper 1.0.0 依赖 PyAV 11 源码编译。
+# macOS 使用仍兼容 WhisperModel API 的新版本，以便使用预编译 PyAV。
+faster-whisper==1.2.1
+# pyannote-audio 3.1.1 仍调用 torchaudio.set_audio_backend / torchaudio.info；
+# torchaudio 2.6 起已移除这些接口，因此固定到 2.5.1。
+torch==2.5.1
+torchaudio==2.5.1
+# pyannote-core/metrics/database/pipeline 6.x 要求 numpy>=2，
+# 与仍使用 np.NaN 的 pyannote-audio 3.1.1 冲突，固定到 5.x / 3.x。
+pyannote-core==5.0.0
+pyannote-database==5.1.2
+pyannote-metrics==3.2.1
+pyannote-pipeline==3.0.1
+# transformers 5.x 要求 torch>=2.6，会把 torch 2.5.1 判定为不可用并禁用
+# PyTorch 后端，导致 WhisperX 无法加载 Wav2Vec2 对齐模型，固定到 4.48.x。
+transformers==4.48.3
+tokenizers==0.21.0
+huggingface-hub==0.27.1

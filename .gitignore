@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local
+/library/
+/projects/
+/models/
+/tests/
+/fonts/
+/教程/
+/RESUME_PROJECT.md
+__pycache__/
+.pytest_cache/
+.venv/
+.venv-allinone/
+.venv-separation/
